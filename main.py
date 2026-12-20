@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
+"""Write one deadpan alarm-clock line (under 140 chars) to /output/entry.txt."""
 import os
 
-LINE = "Fifth snooze: the blanket has custody, the cold floor is waiting, your 9 a.m. meeting looms, and last night's gym promise just died."
+LINE = "Fifth snooze: the blanket has custody, the floor is cold, your 9 a.m. meeting looms, and last night's gym promise is officially dead."
 
 
 def main():
